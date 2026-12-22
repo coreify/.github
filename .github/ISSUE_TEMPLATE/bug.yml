@@ -1,0 +1,34 @@
+name: Bug report
+description: Something does not work the way it should
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Say what you expected as well. Paste the full error if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it ourselves?
+      description: The shortest code or command that shows the problem. This is formatted as code, so no backticks are needed.
+      render: ts
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Where does it run?
+      description: Your operating system, and the Node.js or browser version.
+      placeholder: macOS 27, Node.js 24
+    validations:
+      required: true
