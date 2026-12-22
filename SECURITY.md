@@ -4,7 +4,7 @@
 
 Please do not open a public issue for a security problem.
 
-Open the repository of the package, go to **Security**, and choose **Report a vulnerability**. Only the maintainers can see your report.
+Open the repository of the package, go to **Security and quality**, and choose **Report a vulnerability**. Only the maintainers can see your report.
 
 Include what you can:
 
