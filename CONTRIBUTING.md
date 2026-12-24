@@ -11,7 +11,7 @@ Bug reports, ideas, documentation fixes and code are all welcome. Small changes 
 
 ## Set up
 
-You need [Node.js](https://nodejs.org) 22 or higher. `unit` and `pfpx` also need [Bun](https://bun.sh). `quitx` works on macOS only.
+You need [Node.js](https://nodejs.org) 22 or higher. `unit` also needs [Bun](https://bun.sh).
 
 Fork the repository, clone your fork, then install:
 
@@ -30,7 +30,7 @@ Fork the repository, clone your fork, then install:
 | `npm run typecheck` | Check the types |
 | `npm run format` | Format the files |
 
-`graph` has no lint or type check command yet.
+`graph` has no lint command yet.
 
 ## Open a pull request
 
